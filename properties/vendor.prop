@@ -4,5 +4,8 @@ bluetooth.device.default_name=OnePlus 13
 # Device name
 ro.product.marketname=OnePlus 13
 
+# Graphics
+ro.surface_flinger.refresh_rate_overlay_node=/sys/kernel/oplus_display/test_te
+
 # USB
 vendor.usb.product_string=OnePlus 13
